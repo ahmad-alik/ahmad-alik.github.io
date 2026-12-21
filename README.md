@@ -1,2 +1,3 @@
-# ahmad-alik.github.io
-Muhammad Ahmad | Full-Stack Developer Portfolio
+# Muhammad Ahmad | Full-Stack Developer
+
+[View the portfolio](https://ahmad-alik.github.io/)
